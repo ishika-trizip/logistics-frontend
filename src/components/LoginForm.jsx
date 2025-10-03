@@ -78,14 +78,14 @@ export function LoginForm({ className, ...props }) {
       } else {
         const error_message = result.error || "Login failed. Please try again.";
         console.log("Login failed with error:", error_message);
-        show_error(error_message);
+        // Error handling is done by axios interceptor, just set local state for UI feedback
         setMessage(error_message);
         setShake(true);
       }
     } catch (err) {
       console.error("Login error:", err);
-      const error_message = "An unexpected error occurred. Please try again.";
-      show_error(error_message);
+      // Error handling is done by axios interceptor, just set local state for UI feedback
+      const error_message = "Login failed. Please try again.";
       setMessage(error_message);
       setShake(true);
     }
