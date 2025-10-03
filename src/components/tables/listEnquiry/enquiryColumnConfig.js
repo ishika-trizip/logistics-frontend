@@ -1,0 +1,178 @@
+// Enquiry Column Configuration with RBAC support
+export const enquiryColumnConfig = [
+  {
+    id: "list_enquiry_enquiry_no",
+    header: "Enquiry Details",
+    accessorKey: "enquiryNo",
+    visible: true,
+    sortable: true,
+  },
+  {
+    id: "list_enquiry_enquiry_type",
+    header: "Enquiry Type",
+    accessorKey: "enquiryType", // combination: enquiry_type + created_on
+    visible: true,
+    sortable: true,
+  },
+  {
+    id: "list_enquiry_customer_name",
+    header: "Customer Name",
+    accessorKey: "customerName",
+    visible: true,
+    sortable: true,
+  },
+  {
+    id: "list_enquiry_industry_type",
+    header: "Industry Type",
+    accessorKey: "industryType",
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_locations",
+    header: "Locations",
+    accessorKey: "fromLocation", // combination: from_location + to_location
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_vehicle_type",
+    header: "Vehicle Type",
+    accessorKey: "vehicleType", // combination: vehicle_type + vehicle_weight_capacity
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_required_on_date",
+    header: "Required On Date",
+    accessorKey: "requiredOnDate",
+    visible: true,
+    sortable: true,
+  },
+  {
+    id: "list_enquiry_min_weight_guarantee",
+    header: "Min Weight Guarantee",
+    accessorKey: "minWeightGuarantee",
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_material_weight",
+    header: "Material Weight",
+    accessorKey: "materialWeight", // combination: material_weight + weight_unit
+    visible: true,
+    sortable: true,
+  },
+  {
+    id: "list_enquiry_material_dimensions",
+    header: "Material Dimensions",
+    accessorKey: "materialDimensions", // combination: material_dimensions + material_dimensions_unit
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_order_list",
+    header: "Order Details",
+    accessorKey: "orderNumber", // combination: order_number + order_date
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_target_rate",
+    header: "Client Expected Rate",
+    accessorKey: "targetRate",
+    visible: true,
+    sortable: true,
+  },
+  {
+    id: "list_enquiry_rate_uom_type",
+    header: "Rate UOM Type",
+    accessorKey: "rateUomType",
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_key_account_manager",
+    header: "Key Account Manager",
+    accessorKey: "keyAccountManager",
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_remarks",
+    header: "Remarks",
+    accessorKey: "remarks",
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_created_by",
+    header: "Created By",
+    accessorKey: "createdBy",
+    visible: true,
+    sortable: false,
+  },
+  {
+    id: "list_enquiry_status",
+    header: "Status",
+    accessorKey: "status",
+    visible: false,
+    sortable: true,
+  },
+  
+  // Sub-data columns for searchability (hidden by default)
+  {
+    id: "list_enquiry_created_on",
+    header: "Created On",
+    accessorKey: "createdOn",
+    visible: false,
+    sortable: true,
+    isSubData: true,
+    parentColumn: "list_enquiry_enquiry_no",
+  },
+  {
+    id: "list_enquiry_to_location",
+    header: "To Location",
+    accessorKey: "toLocation",
+    visible: false,
+    sortable: false,
+    isSubData: true,
+    parentColumn: "list_enquiry_locations",
+  },
+  {
+    id: "list_enquiry_vehicle_weight_capacity",
+    header: "Vehicle Weight Capacity",
+    accessorKey: "vehicleWeightCapacity",
+    visible: false,
+    sortable: false,
+    isSubData: true,
+    parentColumn: "list_enquiry_vehicle_type",
+  },
+  {
+    id: "list_enquiry_weight_unit",
+    header: "Weight Unit",
+    accessorKey: "weightUnit",
+    visible: false,
+    sortable: false,
+    isSubData: true,
+    parentColumn: "list_enquiry_material_weight",
+  },
+  {
+    id: "list_enquiry_material_dimensions_unit",
+    header: "Dimensions Unit",
+    accessorKey: "materialDimensionsUnit",
+    visible: false,
+    sortable: false,
+    isSubData: true,
+    parentColumn: "list_enquiry_material_dimensions",
+  },
+  {
+    id: "list_enquiry_order_date",
+    header: "Order Date",
+    accessorKey: "orderDate",
+    visible: false,
+    sortable: true,
+    isSubData: true,
+    parentColumn: "list_enquiry_order_list",
+  },
+]
